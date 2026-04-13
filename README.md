@@ -35,6 +35,13 @@ cd ai-playground
 3. **최소 구현** — 동작하는 것부터, 완벽한 것은 나중에
 4. **문서화** — 무엇을 시도했고 무엇을 배웠는지 기록
 
+## 현재 상태
+
+- [x] 저장소 초기 세팅 (README, design docs)
+- [ ] poc/shared-memory/ — mcp-memory-service docker + 테스트
+- [ ] poc/skill-reducer/ — keeper instruction token 분석
+- [ ] poc/hello-agent/ — 최소 OCaml agent 예제
+
 ## 관련 제안
 
 - Multi-Agent Shared Memory 오픈소스 3종
