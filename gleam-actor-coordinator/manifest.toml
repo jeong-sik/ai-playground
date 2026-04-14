@@ -1,0 +1,4 @@
+# Packages pinned by gleam update
+gleam_stdlib = "~> 0.34"
+gleam_otp = "~> 1.2"
+gleam_erlang = "~> 0.25"
