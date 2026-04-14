@@ -1,0 +1,3 @@
+(lang dune 3.17)
+(name ocaml-effects-keeper)
+(package (name ocaml-effects-keeper) (allow_empty))
