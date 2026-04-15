@@ -1,0 +1,11 @@
+opam-version: "2.0"
+name: "a2a-bridge"
+version: "0.1.0"
+depends: [
+  "dune" {>= "3.17"}
+  "ocaml" {>= "5.1"}
+  "yojson" {>= "2.0"}
+]
+build: [
+  ["dune" "build"]
+]
