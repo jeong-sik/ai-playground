@@ -1,0 +1,5 @@
+(executable
+ (name main)
+ (public_name ocaml-agent-memory-demo)
+ (modules main)
+ (libraries ocaml_agent_memory))

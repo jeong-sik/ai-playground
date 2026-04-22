@@ -1,0 +1,13 @@
+(lang dune 3.22)
+(name ocaml_agent_memory)
+(generate_opam_files true)
+(source (github jeong-sik/ai-playground))
+(authors "minjae")
+(maintainers "minjae")
+(license MIT)
+
+(package
+ (name ocaml_agent_memory)
+ (synopsis "AI Agent Three-Tier Memory PoC in OCaml")
+ (description "Episodic, Semantic, and Procedural memory layers for AI agents")
+ (depends ocaml dune))
