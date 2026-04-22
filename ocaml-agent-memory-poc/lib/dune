@@ -1,0 +1,5 @@
+(library
+ (name ocaml_agent_memory)
+ (public_name ocaml_agent_memory)
+ (modules memory_types episodic_memory semantic_memory procedural_memory agent_memory)
+ (libraries unix))
